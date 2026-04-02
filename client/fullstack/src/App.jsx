@@ -14,3 +14,4 @@ function App() {
 }
 
 export default App;
+//Imafe upload feature added to the app component. The Upload component is imported and used to handle image uploads. The handleUpload function logs the uploaded image file to the console.
